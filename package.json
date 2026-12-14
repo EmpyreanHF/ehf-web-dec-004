@@ -1,0 +1,17 @@
+{
+  "name": "ehf-site",
+  "version": "1.0.0",
+  "description": "Empyrean Humanitarian Foundation \u2014 site and backend in one deploy.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.7.0"
+  }
+}
